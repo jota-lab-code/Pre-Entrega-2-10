@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Carrito</title>
+
+    <link rel="stylesheet" href="../css/styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="div-logo"><a class="logo" href="../index.html">LOGO</a></div>
+
+      <p class="parrafo">Silvana Casavalle Musica</p>
+
+      <nav class="header-nav">
+        <ul>
+          <li><a href="../index.html">Inicio</a></li>
+          <li><a href="./contacto.html">Contacto</a></li>
+          <li><a href="./multimedia.html">Multimedia</a></li>
+          <li>
+            <a href="./carrito.html" class="carrito-icono"
+              >🛒<span id="contador-carrito"></span
+            ></a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <h1>Carrito de compras</h1>
+      <section id="contenedor-carrito" class="contenedor-tarjetas">
+        <!-- Productos del carrito -->
+      </section>
+      <div id="acciones-carrito" class="acciones-carrito">
+        <!-- Botones de eliminar y finalizar compra se agregan desde JS -->
+      </div>
+      <section id="resumen-carrito">
+        <!-- Aca ira el resumen del carrito -->
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Sitio realizado por EL VUELO</p>
+      <nav>
+        <ul class="footer-list">
+          <li>
+            <img src="../img/logo whatsapp.png" alt="logo whatsapp" />
+            <img src="../img/logo instagram.png" alt="logo instagram" />
+          </li>
+        </ul>
+      </nav>
+    </footer>
+    <script src="../js/carrito.js" type="module"></script>
+  </body>
+</html>
