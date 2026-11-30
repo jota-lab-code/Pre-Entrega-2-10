@@ -6,7 +6,7 @@ import {
 
 import { actualizarContador, mostrarMensaje } from "./ui.js";
 
-export const agregarAlCarrito = () => {
+export const agregarAlCarrito = (producto) => {
   const carrito = obtenerCarrito();
 
   carrito.push(producto);
